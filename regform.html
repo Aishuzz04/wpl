@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration form</title>
+    <link rel="stylesheet" href="restyles.css">
+</head>
+<body>
+    <h1>MCA Student Registration</h1>
+    <form action="" method="post">
+        <p>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required>
+        </p>
+        <p>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required>
+        </p>
+        <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+        </p>
+        <p>
+            <label for="dob">Date Of Birth:</label>
+            <input type="date" id="dob" name="dob" required>
+        </p>
+        <p style="width: auto;">
+            <label>Gender:</label>
+            
+            <input type="radio" id="male" name="gender" value="Male">
+            <label for="male">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="Female">
+            <label for="female">Female</label>
+            
+            <input type="radio" id="other" name="gender" value="Other">
+            <label for="other">Other</label>
+        </p>
+        <p>
+            <label for="qualification">Previous Qualification:</label>
+            <select id="qualification" name="qualification" required>
+                <option value="">select Qualification</option>
+                <option value="bca">BCA</option>
+                <option value="bsc">BSc computer Science</option>
+                <option value="bcom">B.Com (with Maths)</option>
+                <option value="other">Other Bachelor Degree</option>
+            </select>
+        </p>
+        <p>
+            <label for="address">Address:</label>
+            <textarea id="address" name="address" rows="3" required></textarea>
+        </p>
+        <p>
+            <label for="phn">Phone Number:</label>
+            <input type="tel" id="phn" name="phn" pattern="[0-9]{10}" required>
+        </p>
+        <p>
+            <button type="submit">Register</button>
+        </p>
+    </form>
+</body>
+</html>

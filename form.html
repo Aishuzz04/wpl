@@ -1,0 +1,47 @@
+<html>
+<head>
+	<title>Text Input Controls</title>
+</head>
+<body>
+<style>
+	body{
+		background-color : lightblue;
+	}
+	h1{
+		color : navy;
+		margin-left : 20px;
+	}
+</style>
+<h1>Register</h1>
+	<form>
+		UserID: <input type = "text" name = "userid"/>
+		<br><br>
+		Password: <input type = "password" name = "password" />
+		<br><br>
+		<textarea rows = "5" cols = "50" name = "description">
+		Enter description here...
+		</textarea>
+		<br>
+		<input type ="checkbox" name= "maths" value = "on" >Maths
+		<input type ="checkbox" name= "physics" value = "on" >Physics
+		<br>
+		<p>Please select your favourite language:</p>
+		<input type ="radio" id="HTML" name= "favlng" value = "HTML" />
+		<label for="HTML">HTML</label><br>
+		<input type ="radio" id="CSS" name= "favlng" value = "CSS" />
+		<label for="CSS">CSS</label>
+		<br>
+		<label for="car">Choose a Car:</label>
+		<select id="car" name="car">
+			<option value="volvo">Volvo</option>
+			<option value="saab">Saab</option>
+			<option value="fiat">Fiat</option>
+			<option value="audi">Audi</option>
+		</select>
+		<br><br>
+		<input type ="submit" name= "submit" value = "Submit" />
+		<input type ="reset" name= "reset" value = "Reset" />
+		<input type ="button" name= "ok" Value= "Ok" /><br>
+	</form>
+</body>
+</html>
